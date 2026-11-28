@@ -1,0 +1,9 @@
+{
+  "version": "1.4.2",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.4.2/NTS-FaceAttendance-Setup.exe",
+  "sha256": "186958a30b36f0b81aafb28c21b005002fb9d07af968731149e40e0a4281dedd",
+  "notes": "- Settings split into pages (Licence, Company, Attendance rules, Devices, Recognition, Backup, Software update)\n- Automatic updates from GitHub",
+  "date": "2026-11-28",
+  "size": 237474,
+  "sig": "vHtT8UNN8W2j1pqDA4pl2bm8evvsQE5SYGy1ZQc2LUIADX76Mroi7oYYr0eMhYx6_q7r3GZ64qPiqtaceGyrDA"
+}
