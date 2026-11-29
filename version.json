@@ -1,9 +1,9 @@
 {
-  "version": "1.5.6",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.6/NTS-FaceAttendance-Setup.exe",
-  "sha256": "c57de010f049b6af457085b109317dcc19ddeebfd92cb7f8d048d9406d8edbb1",
-  "notes": "Shift grace rules: Late, Early out, Under time, OT1, OT2 on holidays/week offs, option to ignore Late/Early out when working hours are completed. Clickable dashboard cards.",
+  "version": "1.5.7",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.7/NTS-FaceAttendance-Setup.exe",
+  "sha256": "a3f39a889ca91bf3b3d480547e281aa565c47a4096350ab885226abf09f251e8",
+  "notes": "Dashboard: bigger summary cards (click for details), OT1 / OT2 cards, From–To dates, Department and Employee filters, scrolling live movement. Update address hidden.",
   "date": "2026-11-29",
-  "size": 318391,
-  "sig": "E6QXAB7wWgvb8J0fVzDXoBysFAp63MEaNpLQKlWS-wdEL6F_-2pWhjCqAqWs234uNYfOQhlykZDRDU9ZPWiwDA"
+  "size": 320293,
+  "sig": "v7X38Mg3ThxocAmXatf5ybhX3DtNm0kQo-6uO9382l1pCsidr3efvptcakbVL9GKLltsLyRoQ5VEDEB_DVIDAA"
 }
