@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.1/NTS-FaceAttendance-Setup.exe",
-  "sha256": "dd49e62712108aa0f176e974386f0839bb31d68fb3203ff8caa5aae2a1656e26",
-  "notes": "Fix: first start now always shows 'Create the administrator'.",
+  "version": "1.5.2",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.2/NTS-FaceAttendance-Setup.exe",
+  "sha256": "6fab253d1e532f0875ecf685227077d4fd6368358154ebd57e8238cd6e191e4f",
+  "notes": "Renamed to Crenya with the new logo. Default administrator (must change password at first login). First-start screen fix.",
   "date": "2026-11-29",
-  "size": 258458,
-  "sig": "I4nLnVsaBuN4uLzLHOnyyyqz0udl6dfriorjoOnI-hto9DTHwutbTs-x11gWWCrLW0-mcnwLqoI0ApdjMRTKAQ"
+  "size": 302405,
+  "sig": "WlzSquV44luK2oB0p_76DX3nml0dbSFrOmp_tvusptSCuIS10NjKZk44M094ofVbLD2sA83ghVXoltO-lKUEAA"
 }
