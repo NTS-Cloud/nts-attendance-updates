@@ -1,9 +1,9 @@
 {
-  "version": "1.5.3",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.3/NTS-FaceAttendance-Setup.exe",
-  "sha256": "6a558fc57fab12795e8eeb74fdc0812924b96f76b8d395a59f1c082d6407a848",
-  "notes": "Import employees from Excel or CSV (template with examples, check before import) and from ZKTeco devices (choose users).",
+  "version": "1.5.4",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.4/NTS-FaceAttendance-Setup.exe",
+  "sha256": "9f750c47a61dbdebaccc96f75c41145f27e65737ce6df20997932678e5720c94",
+  "notes": "ZKTeco: machine clock is set to the PC time automatically; punches saved as Unknown are linked when the Device User ID is set on the employee.",
   "date": "2026-11-29",
-  "size": 309422,
-  "sig": "vA9KJrhOHGjEEuIRmre2A_srfYChKJFops-uLFt9iXYP3Wt_vmHCQfSts1Gd3ZYwjL1J6E1PrYbwNRKVsAaUAA"
+  "size": 309812,
+  "sig": "HfmD-cn7dpTnH2_bakvsIH-jTgkFO9We6E5NUv0RZlI4IxWa6_bExdc5JiNfyfVoB9JxslNZIDXYDV6y8twrBQ"
 }
