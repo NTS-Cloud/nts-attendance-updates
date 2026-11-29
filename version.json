@@ -1,9 +1,9 @@
 {
-  "version": "1.5.9",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.9/NTS-FaceAttendance-Setup.exe",
-  "sha256": "6139c7c6abe97f9e8d1bcdcf821e8467f75ab30d5c5f91f8f74ab44e8ec4fd0d",
-  "notes": "Improved software update.",
+  "version": "1.6.1",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.6.1/NTS-FaceAttendance-Setup.exe",
+  "sha256": "e7e8424611a0aa6441304433c00ab5598b1ec43d56f602e5fe4cc6f9ccb9239b",
+  "notes": "Consolidated report by status. Daily report shows shift timing only.",
   "date": "2026-11-29",
-  "size": 322471,
-  "sig": "X6BWDb2O4HOiHEH6eapKCHhVTKz4wW5KPIKrMgeJQuKW7trivjQBmNFuFNvddhyNdFMJMC0I-J2hF1ypwwdbDQ"
+  "size": 322765,
+  "sig": "8tJtgG7SkAJ38caeE4rSV62_qBMqWH6AKH8kwFwGYmHjFoREVGX9H-Iy5yJmoGTfj8In7gBWue3GCqm8nVfyAQ"
 }
