@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.0/NTS-FaceAttendance-Setup.exe",
-  "sha256": "9cd44b136962e44df87a762d5d53e02baed64cdd15fb3b2fa8650e2772e5d5ed",
-  "notes": "User logins with roles and permissions (Administrator, HR Manager, Supervisor, Employee or your own), leave approvals, activity log. Deep-learning face recognition upgrade (ResNet-100 option, multi-frame confirmation, self-learning, Hikvision RTSP over TCP). Departments, designations, gender. Public holidays and OT2. Night-shift overtime fix.",
+  "version": "1.5.1",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.1/NTS-FaceAttendance-Setup.exe",
+  "sha256": "dd49e62712108aa0f176e974386f0839bb31d68fb3203ff8caa5aae2a1656e26",
+  "notes": "Fix: first start now always shows 'Create the administrator'.",
   "date": "2026-11-29",
-  "size": 258390,
-  "sig": "LVVUMzdaNBg0-LHu7NtNcYEH611-_MyuqcWdQxQi8byVwIb0j4HsdPS-Jmj168qziiQXUHdlNk8p6LjC1ZGJAg"
+  "size": 258458,
+  "sig": "I4nLnVsaBuN4uLzLHOnyyyqz0udl6dfriorjoOnI-hto9DTHwutbTs-x11gWWCrLW0-mcnwLqoI0ApdjMRTKAQ"
 }
