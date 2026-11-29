@@ -1,9 +1,9 @@
 {
-  "version": "1.5.7",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.7/NTS-FaceAttendance-Setup.exe",
-  "sha256": "a3f39a889ca91bf3b3d480547e281aa565c47a4096350ab885226abf09f251e8",
-  "notes": "Dashboard: bigger summary cards (click for details), OT1 / OT2 cards, From–To dates, Department and Employee filters, scrolling live movement. Update address hidden.",
+  "version": "1.5.8",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.8/NTS-FaceAttendance-Setup.exe",
+  "sha256": "664783e6ffb59fe79804f9f13969ac1e1f22735ffa22e9818e51efa55fe24a6d",
+  "notes": "Silent updates: no PowerShell window. A Crenya 'Updating' screen is shown and the app opens again by itself.",
   "date": "2026-11-29",
-  "size": 320293,
-  "sig": "v7X38Mg3ThxocAmXatf5ybhX3DtNm0kQo-6uO9382l1pCsidr3efvptcakbVL9GKLltsLyRoQ5VEDEB_DVIDAA"
+  "size": 322342,
+  "sig": "5o1kwX7OOlwPRQr--XiI9CmQdRJl09ELI7nbzomzk3W1L2Yl4mAU2YQoQSXmngx7zgIcLeE6qCsTJqXZWEcHBA"
 }
