@@ -1,9 +1,9 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.4.2/NTS-FaceAttendance-Setup.exe",
-  "sha256": "186958a30b36f0b81aafb28c21b005002fb9d07af968731149e40e0a4281dedd",
-  "notes": "- Settings split into pages (Licence, Company, Attendance rules, Devices, Recognition, Backup, Software update)\n- Automatic updates from GitHub",
-  "date": "2026-11-28",
-  "size": 237474,
-  "sig": "vHtT8UNN8W2j1pqDA4pl2bm8evvsQE5SYGy1ZQc2LUIADX76Mroi7oYYr0eMhYx6_q7r3GZ64qPiqtaceGyrDA"
+  "version": "1.5.0",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.0/NTS-FaceAttendance-Setup.exe",
+  "sha256": "9cd44b136962e44df87a762d5d53e02baed64cdd15fb3b2fa8650e2772e5d5ed",
+  "notes": "User logins with roles and permissions (Administrator, HR Manager, Supervisor, Employee or your own), leave approvals, activity log. Deep-learning face recognition upgrade (ResNet-100 option, multi-frame confirmation, self-learning, Hikvision RTSP over TCP). Departments, designations, gender. Public holidays and OT2. Night-shift overtime fix.",
+  "date": "2026-11-29",
+  "size": 258390,
+  "sig": "LVVUMzdaNBg0-LHu7NtNcYEH611-_MyuqcWdQxQi8byVwIb0j4HsdPS-Jmj168qziiQXUHdlNk8p6LjC1ZGJAg"
 }
