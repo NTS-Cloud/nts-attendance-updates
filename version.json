@@ -1,9 +1,9 @@
 {
-  "version": "1.5.4",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.4/NTS-FaceAttendance-Setup.exe",
-  "sha256": "9f750c47a61dbdebaccc96f75c41145f27e65737ce6df20997932678e5720c94",
-  "notes": "ZKTeco: machine clock is set to the PC time automatically; punches saved as Unknown are linked when the Device User ID is set on the employee.",
+  "version": "1.5.5",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.5/NTS-FaceAttendance-Setup.exe",
+  "sha256": "a738a33673d5188062f1455a65b3a100c6e9c8741fcb4a26e127a3563de7d425",
+  "notes": "Daily and Consolidated Attendance reports in the HR layout, with one-click Excel and PDF downloads (Consolidated on A3). Missing Punch status. Night shift: a morning IN starts a new day.",
   "date": "2026-11-29",
-  "size": 309812,
-  "sig": "HfmD-cn7dpTnH2_bakvsIH-jTgkFO9We6E5NUv0RZlI4IxWa6_bExdc5JiNfyfVoB9JxslNZIDXYDV6y8twrBQ"
+  "size": 316217,
+  "sig": "OFyc462WlPenxzGuFxrxrD5PvqpAD91TFoXysyMW8PSHI9QqmpryOgwFX386gUyyLkXugeGoMpli78Q_FoMXDA"
 }
