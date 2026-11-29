@@ -1,9 +1,9 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.2/NTS-FaceAttendance-Setup.exe",
-  "sha256": "6fab253d1e532f0875ecf685227077d4fd6368358154ebd57e8238cd6e191e4f",
-  "notes": "Renamed to Crenya with the new logo. Default administrator (must change password at first login). First-start screen fix.",
+  "version": "1.5.3",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.5.3/NTS-FaceAttendance-Setup.exe",
+  "sha256": "6a558fc57fab12795e8eeb74fdc0812924b96f76b8d395a59f1c082d6407a848",
+  "notes": "Import employees from Excel or CSV (template with examples, check before import) and from ZKTeco devices (choose users).",
   "date": "2026-11-29",
-  "size": 302405,
-  "sig": "WlzSquV44luK2oB0p_76DX3nml0dbSFrOmp_tvusptSCuIS10NjKZk44M094ofVbLD2sA83ghVXoltO-lKUEAA"
+  "size": 309422,
+  "sig": "vA9KJrhOHGjEEuIRmre2A_srfYChKJFops-uLFt9iXYP3Wt_vmHCQfSts1Gd3ZYwjL1J6E1PrYbwNRKVsAaUAA"
 }
