@@ -1,9 +1,9 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.6.1/NTS-FaceAttendance-Setup.exe",
-  "sha256": "e7e8424611a0aa6441304433c00ab5598b1ec43d56f602e5fe4cc6f9ccb9239b",
-  "notes": "Consolidated report by status. Daily report shows shift timing only.",
-  "date": "2026-11-29",
-  "size": 322765,
-  "sig": "8tJtgG7SkAJ38caeE4rSV62_qBMqWH6AKH8kwFwGYmHjFoREVGX9H-Iy5yJmoGTfj8In7gBWue3GCqm8nVfyAQ"
+  "version": "1.7.0",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.7.0/NTS-FaceAttendance-Setup.exe",
+  "sha256": "f7b6b841cfc1f1ff1f4d0b8abf693d757819d26738bbdfe6662902163563b561",
+  "notes": "Cloud link: use this PC as the camera PC for a Crenya Attendance Cloud company.",
+  "date": "2026-11-30",
+  "size": 325578,
+  "sig": "LwPY3AA5FI-pADudrtgdQezgdI6HpUu08rzJ_1JtAf75tydAg_Fp9pBc6urlNWIgULkSwDp7PgTheD73mX9OAw"
 }
