@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.2/NTS-FaceAttendance-Setup.exe",
-  "sha256": "5f93022e8d61f18b89b126bd07258b618a60e2d8dcac992aadf0e124be4ff70e",
-  "notes": "Leaves now has separate pages at the top: Leave applications, Leave types, Public holidays.",
+  "version": "1.8.3",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.3/NTS-FaceAttendance-Setup.exe",
+  "sha256": "930773a4360cd11c8a3bdf3e78993e194cf17562b0c9653fb10f0f887a428d77",
+  "notes": "Settings > Devices: new \"Search ZKTeco on network\" button finds ZKTeco machines on the same network; add one with one click. Leaves has separate pages: applications, types, public holidays.",
   "date": "2026-12-28",
-  "size": 327355,
-  "sig": "k7ONiJzewNKKW18cnAVaG3LlTPKVBdzSil_dlwHJy4jC6w1t2mWpsomaUQeOCvfsXeBPGLcW-qJfgwFwsu0kCA"
+  "size": 329221,
+  "sig": "aj3-MdFg6t1EZitIC6GffdFR1C45Gfi0HSnkUI7kMwHYlz_sqNlnCzcRuEUC7wQb3n3Nll6D-az_c429ZE8pAw"
 }
