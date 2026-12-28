@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.1/NTS-FaceAttendance-Setup.exe",
-  "sha256": "1578ad0d5def0e263649a2aa38bb80daf6add53d143920a66f8f3783e6b82450",
-  "notes": "Setup now installs Python and libraries in the background - no PowerShell window. Includes 1.8.0: Crenya Attendance (Offline) name, night overtime OTN (9 pm - 5 am, Oman Labour Law), Positions.",
+  "version": "1.8.2",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.2/NTS-FaceAttendance-Setup.exe",
+  "sha256": "5f93022e8d61f18b89b126bd07258b618a60e2d8dcac992aadf0e124be4ff70e",
+  "notes": "Leaves now has separate pages at the top: Leave applications, Leave types, Public holidays.",
   "date": "2026-12-28",
-  "size": 327167,
-  "sig": "NiOCRoZg02Faq4BY1IBr0gErl1UJR7nKmt-6o2K9i5KX7thwYnB5aLGNtWkDoAn8j0IzatF5Hi6LAGzSDXamCw"
+  "size": 327355,
+  "sig": "k7ONiJzewNKKW18cnAVaG3LlTPKVBdzSil_dlwHJy4jC6w1t2mWpsomaUQeOCvfsXeBPGLcW-qJfgwFwsu0kCA"
 }
