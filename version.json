@@ -1,9 +1,9 @@
 {
-  "version": "1.8.5",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.5/NTS-FaceAttendance-Setup.exe",
-  "sha256": "78f97e6cbb04b7152d6ce7d0ded200e2b32c4612709d931df2f6dcef35800841",
-  "notes": "New Attendance page: mark present and add missing punches, highlighted in reports. Flexible shift fix: early check-ins stay on their own date. Employee search and compact reports. Reports to and Final approver for leave.",
+  "version": "1.8.6",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.6/NTS-FaceAttendance-Setup.exe",
+  "sha256": "9b90b39ee4be42b81165122398372b58298ba420ce8a8e91c95c021977d5ae9d",
+  "notes": "New dashboard. Shift Assignments page. Leave balance with opening days and carry forward. Reports show every date and print the company name in English and Arabic. Import / Export menus, short names, clearer Employees and Devices pages.",
   "date": "2026-12-29",
-  "size": 788586,
-  "sig": "sZjoR-SFuJlkJvNXkeac4p82Mqpg9-04xstPTQwtHwKgRFi0r_oHE8K9bkk3ZyqeaXCSAExTKzwZuImUvpuoBA"
+  "size": 801720,
+  "sig": "nYhMKcY3TYhhyP71Wk9skGX9qABqP32s8hWcxk-VcdaL49em-h-o6f3cgEaAkuyPf1jIIBBuhmRnmBknHGR0BQ"
 }
