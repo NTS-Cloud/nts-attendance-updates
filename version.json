@@ -1,9 +1,9 @@
 {
-  "version": "1.8.6",
-  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.6/NTS-FaceAttendance-Setup.exe",
-  "sha256": "9b90b39ee4be42b81165122398372b58298ba420ce8a8e91c95c021977d5ae9d",
-  "notes": "New dashboard. Shift Assignments page. Leave balance with opening days and carry forward. Reports show every date and print the company name in English and Arabic. Import / Export menus, short names, clearer Employees and Devices pages.",
-  "date": "2026-12-29",
-  "size": 801720,
-  "sig": "nYhMKcY3TYhhyP71Wk9skGX9qABqP32s8hWcxk-VcdaL49em-h-o6f3cgEaAkuyPf1jIIBBuhmRnmBknHGR0BQ"
+  "version": "1.8.7",
+  "url": "https://github.com/NTS-Cloud/nts-attendance-updates/releases/download/v1.8.7/NTS-FaceAttendance-Setup.exe",
+  "sha256": "c04956bdceeca83c18129384d6030bebedd07ccbcba1c38eb007a65296131a17",
+  "notes": "Import old check-ins from another attendance system (Employees, Import). Reports by email, every day or at month end. Voice helper (switch it on in Settings, Company). Clearer Users, Roles and Activity log pages.",
+  "date": "2026-12-30",
+  "size": 816950,
+  "sig": "Z3YzGzo3nEl9ELj2B1bUDXFmFcIF0ikWy_LFJBUu9ReJ0vcLsOM601mQrlg6rgkgbjLLKgkK8m4ejibDbDDYBA"
 }
